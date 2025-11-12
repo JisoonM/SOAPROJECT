@@ -1,0 +1,7 @@
+{
+    "name": "school/soa-management",
+    "description": "Statement of Account Management System",
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.2"
+    }
+}

@@ -1,0 +1,125 @@
+/* Dashboard specific styles */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.stat-card {
+    background: var(--surface);
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+    border: 1px solid var(--border-color);
+}
+
+.stat-card h3 {
+    color: var(--muted);
+    font-size: 0.875rem;
+    margin: 0;
+}
+
+.stat-card .value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--fg);
+    margin: 0.5rem 0;
+}
+
+.stat-card .trend {
+    font-size: 0.875rem;
+    color: #10b981;
+}
+
+/* CSS-only Bar Chart */
+.bar-chart {
+    display: flex;
+    align-items: flex-end;
+    height: 200px;
+    gap: 8px;
+    padding: 1.5rem;
+    background: var(--card-bg);
+    border-radius: 0.5rem;
+}
+
+.bar-chart .bar {
+    flex: 1;
+    background: linear-gradient(to top, #60a5fa, #34d399);
+    border-radius: 4px 4px 0 0;
+    transition: height 0.3s ease;
+}
+
+/* CSS-only Donut Chart */
+.donut-chart {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: conic-gradient(
+        #60a5fa 0% 70%,
+        #34d399 70% 85%,
+        #f472b6 85% 100%
+    );
+    position: relative;
+    margin: 2rem auto;
+}
+
+.donut-chart::before {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: var(--surface);
+    border-radius: 50%;
+    top: 25px;
+    left: 25px;
+}
+
+/* Chart legend */
+.chart-legend {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.legend-color {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+}
+
+/* Dashboard layout */
+.dashboard-container {
+    padding: 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.chart-card {
+    background: var(--surface);
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+    border: 1px solid var(--border-color);
+}
+
+.chart-card h3 {
+    margin: 0 0 1rem 0;
+    font-size: 1rem;
+    color: var(--fg);
+}

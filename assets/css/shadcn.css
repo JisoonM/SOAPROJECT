@@ -1,0 +1,66 @@
+/* shadcn.css - CSS-only ShadCN-like component library (reference)
+   Design tokens and simple components for a clean modern UI.
+*/
+:root{
+  --bg: #0f1724; /* dark background for accents */
+  --card-bg: #ffffff;
+  --muted: #6b7280;
+  --text: #0f1724;
+  --primary: #6366f1;
+  --primary-foreground: #ffffff;
+  --border: #e6e7ee;
+  --radius: 8px;
+  --shadow-sm: 0 1px 2px rgba(16,24,40,0.05);
+  --shadow-md: 0 6px 18px rgba(99,102,241,0.08);
+}
+
+/* Container */
+.ui-container{max-width:1100px;margin:24px auto;padding:20px}
+
+/* Card */
+.ui-card{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:16px}
+.ui-card + .ui-card{margin-top:16px}
+.ui-card h3{margin:0 0 8px;font-size:18px;color:var(--text)}
+.ui-card p{margin:0;color:var(--muted)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:8px;border:1px solid transparent;font-weight:600;cursor:pointer;text-decoration:none}
+.btn:focus{outline:2px solid rgba(99,102,241,0.25);outline-offset:2px}
+.btn-primary{background:var(--primary);color:var(--primary-foreground);box-shadow:var(--shadow-md)}
+.btn-secondary{background:#f8fafc;color:var(--text);border:1px solid var(--border)}
+.btn-ghost{background:transparent;border:1px solid transparent;color:var(--primary)}
+
+/* Inputs */
+.input{display:inline-block;padding:10px 12px;border-radius:8px;border:1px solid var(--border);background:#fff;color:var(--text);min-width:220px}
+.input:focus{border-color:var(--primary);box-shadow:0 0 0 4px rgba(99,102,241,0.06)}
+
+/* Table */
+.ui-table{width:100%;border-collapse:collapse}
+.ui-table th,.ui-table td{padding:10px;border-bottom:1px solid var(--border);text-align:left}
+.ui-table thead th{background:#fbfbfe;font-weight:700}
+
+/* Badge */
+.badge{display:inline-block;padding:4px 8px;border-radius:999px;font-size:13px;background:#eef2ff;color:var(--primary);border:1px solid rgba(99,102,241,0.08)}
+.badge.success{background:#ecfdf5;color:#065f46;border-color:rgba(6,95,70,0.08)}
+.badge.warn{background:#fffbeb;color:#92400e;border-color:rgba(146,64,14,0.06)}
+
+/* Form row */
+.form-row{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.form-row .label{width:140px;color:var(--muted)}
+
+/* Utilities */
+.row{display:flex;gap:12px}
+.col{flex:1}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.center{text-align:center}
+
+/* Modal (simple) */
+.ui-modal-backdrop{position:fixed;inset:0;background:rgba(15,23,36,0.4);display:flex;align-items:center;justify-content:center}
+.ui-modal{width:480px;background:var(--card-bg);border-radius:12px;padding:16px;border:1px solid var(--border);box-shadow:var(--shadow-md)}
+
+/* Responsive tweaks */
+@media (max-width:600px){
+  .form-row{flex-direction:column;align-items:flex-start}
+  .form-row .label{width:auto}
+}
